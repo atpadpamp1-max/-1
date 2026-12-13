@@ -1,0 +1,186 @@
+@Carbonyl addition
+14|carbonyl + carbon nucleophile → alcohol|An organomagnesium carbon adds to C=O before protonation.|Protic sites can consume the nucleophile. Esters may accept two additions.
+16|enolizable carbonyl + carbonyl → β-hydroxy carbonyl|Enol or enolate carbon adds to an electrophilic carbonyl.|Crossed pairs can give several donor and acceptor combinations.
+36|α-halo ester + carbonyl → β-hydroxy ester|An organozinc nucleophile adds at the carbonyl.|A new stereocenter need not be formed selectively.
+48|alkene + aldehyde → oxygenated adduct|Alkene attack at an activated carbonyl develops positive charge.|Trapping, cyclization and elimination can diverge.
+61|silyl enol ether + carbonyl → aldol adduct|The enol derivative acts as a defined carbon donor.|Enol geometry and activator affect relative configuration.
+76|activated alkene + aldehyde → allylic alcohol derivative|Reversible nucleophile addition generates a carbon donor for aldol-like capture.|An electron-poor alkene is needed in the usual model.
+77|α-halo ester + carbonyl → epoxy ester|Addition gives a haloalkoxide that closes by displacement.|Ring closure requires backside geometry.
+84|organic halide + carbonyl → alcohol|The organometallic donor arises in the presence of the acceptor.|Reduction and competing coupling may intervene.
+86|nitroalkane + carbonyl → β-nitro alcohol|A nitronate adds through carbon.|Dehydration can replace addition as the observed endpoint.
+89|carbonyl + alcohol → alcohol + carbonyl|Coordinated hydride transfer uses a cyclic arrangement.|The transfer is reversible. Conjugated double bonds can survive.
+97|α-halo ester + imine → β-amino ester|An ester-derived organozinc donor attacks C=N.|Imine geometry can influence the new stereocenter.
+138|two aldehydes → α-hydroxy ketone|An acyl-anion equivalent reverses ordinary aldehyde polarity.|Two distinct aldehydes can give competing cross-products.
+191|unsaturated halide + aldehyde → unsaturated alcohol|A chromium-bound carbon adds at the aldehyde.|The competition between aldehydes and ketones depends on substrate.
+212|allylsilane + carbonyl → homoallylic alcohol|Electrophile capture at allylic carbon benefits from silicon stabilization.|Substitution on the allyl fragment affects selectivity.
+235|nitroalkane + imine → β-nitro amine|Nitronate carbon adds to a polarized C=N bond.|Imine stability and stereocontrol depend on substituents.
+264|activated alkene + imine → allylic amine derivative|Nucleophile-promoted coupling uses an imine electrophile.|The nitrogen substituent influences electrophilicity.
+@Condensation
+3|aromatic aldehyde + acid anhydride → unsaturated acid|An anhydride enolate adds to the aldehyde and dehydration gives conjugation.|An enolizable anhydride is required.
+17|aldol adduct → conjugated carbonyl|Loss of water establishes a conjugated π system.|Some substrates stop at the addition stage.
+32|enolizable carbonyl + iminium → β-amino carbonyl|Enol attack connects the α carbon to iminium carbon.|Several enolizable positions complicate regiochemistry.
+43|ester enolate + ester → β-keto ester|Tetrahedral collapse releases alkoxide. Product deprotonation can drive the equilibrium.|A classical self-condensation needs a remaining acidic proton.
+44|carbonyl + active methylene → substituted alkene|Carbon addition precedes dehydration.|The donor needs sufficient stabilization after proton loss.
+65|diester → cyclic β-keto ester|Intramolecular enolate acylation connects the ester termini.|Five- and six-membered closures are common.
+85|two ester units → α-hydroxy ketone|Reductive acyl coupling forms a new C–C bond.|Intramolecular and intermolecular coupling compete.
+107|malonate derivative → substituted acid|Enolate alkylation followed by formal decarboxylation rebuilds the α center.|Hindered electrophiles can eliminate instead.
+122|ortho-acylated hydroxyaryl ketone → 1,3-diketone|An intramolecular enolate attacks the ester carbonyl, transferring acyl from O to C.|Placement of the ester relative to the ketone is crucial.
+126|arylamine + aldehyde + pyruvic acid → quinoline-4-carboxylic acid derivative|Condensation and annulation incorporate the amine nitrogen in a fused aromatic ring.|Do not confuse this ring synthesis with the Doebner modification of the Knoevenagel reaction.
+175|α-amino acid → α-acylamino ketone|Acylation and decarboxylation occur through activated intermediates.|The original α configuration may be lost.
+274|β-hydroxy carbonyl → two carbonyl fragments|Cleavage of the α–β bond releases a carbonyl and an enol equivalent.|The addition equilibrium may favor either direction.
+459|β-keto ester → substituted methyl ketone|Enolate substitution and formal decarboxylation expose the ketone.|C versus O alkylation is a possible competition.
+@Olefin formation
+15|carbonyl + phosphorus ylide → alkene|An oxaphosphetane collapses to alkene and phosphine oxide.|Ylide stabilization influences E/Z outcome.
+56|carbonyl + phosphonate anion → alkene|Addition and phosphate elimination form a double bond.|Many stabilized donors favor E, but variants can reverse it.
+80|carbonyl + α-silyl carbanion → alkene|A β-hydroxysilane can eliminate through silicon–oxygen bond formation.|Relative configuration and mode of elimination matter.
+91|carbonyl → terminal methylene derivative|A methylene ylide supplies the terminal carbon.|The new CH₂ terminus has no E/Z descriptor.
+94|α-halo sulfone → alkene|An episulfone intermediate loses sulfur dioxide.|Both substitution and ring geometry affect feasibility.
+117|carbonyl + sulfone donor → alkene|Addition sets up fragmentation of a β-functionalized sulfone.|Geometric selectivity cannot be inferred from connectivity alone.
+124|carbonyl-derived sulfonylhydrazone → alkene|Fragmentation can produce diazo-derived intermediates before nitrogen loss.|Different pathways and alkene positions can compete.
+125|tosylhydrazone → vinyl anion equivalent|Successive deprotonation and nitrogen loss generate a vinylic donor.|Alternative α positions affect regioselectivity.
+166|ammonium derivative → alkene + amine|A β proton is removed as a tertiary amine leaves.|The less substituted alkene is often favored, subject to alignment.
+304|heteroaryl sulfone + carbonyl → alkene|Addition enables intramolecular heteroaryl transfer and fragmentation.|The heteroaryl group affects elimination and E/Z balance.
+478|aldehyde + modified phosphonate donor → unsaturated ester|A modified phosphonate olefination changes kinetic selectivity.|Z enrichment is common for suitable substrates, never guaranteed.
+480|carbonyl → methylene derivative|A metal methylidene exchanges with the carbonyl through a four-membered intermediate.|Ester methylenation can give an enol ether.
+@Pericyclic
+6|diene + dienophile → six-membered cycloadduct|A thermal [4+2] process joins both termini suprafacially.|The diene must access s-cis. Endo preference is conditional.
+7|alkene with allylic H + enophile → shifted alkene adduct|Allylic H transfer accompanies new bond formation in a six-electron array.|An accessible allylic hydrogen is essential.
+18|1,3-dipole + alkene or alkyne → five-membered ring|The dipole supplies three atoms in a [3+2] cycloaddition.|Unsymmetrical partners can give regioisomers.
+28|1,5-diene → rearranged 1,5-diene|A [3,3] shift moves one σ bond and two π bonds.|A chair-like arrangement often lowers steric cost.
+29|hydroxy-1,5-diene → unsaturated carbonyl|A [3,3] shift produces an enol that can tautomerize.|Hydroxyl placement must allow enol formation.
+83|excited carbonyl + alkene → oxetane|Photochemical [2+2] addition can proceed through a biradical.|Facial and positional mixtures can result.
+92|diene + imine → nitrogen heterocycle|A nitrogen analog of [4+2] addition incorporates C=N.|Some polar variants follow stepwise paths.
+148|allyl vinyl ether → unsaturated carbonyl|A [3,3] shift replaces a C–O connection with a C–C bond.|The six-atom arrangement determines stereochemical transfer.
+149|allylic ester enolate derivative → unsaturated acid|A silyl ketene acetal rearranges in a [3,3] topology.|Enolate geometry can determine relative configuration.
+152|allylic alcohol derivative → unsaturated amide|A ketene aminal undergoes an amide-forming [3,3] rearrangement.|Allyl geometry and conformational access matter.
+153|allylic alcohol + orthoester → unsaturated ester|An allyl ketene acetal undergoes a [3,3] shift.|Competing conformations can change stereochemical transfer.
+197|aza-1,5-diene → rearranged aza-diene|Nitrogen is incorporated into a [3,3] array.|Position and charge on nitrogen alter driving force.
+208|allyl aryl ether → allylphenol|A [3,3] shift followed by rearomatization transfers allyl to carbon.|Ortho substitution is common. Blocked positions change the outcome.
+209|divinyl ketone → cyclopentenone|A pentadienyl cation undergoes conrotatory electrocyclization.|Unequal termini can give different elimination sites.
+231|aza-ene partner + multiple bond → rearranged addition product|An ene-type event couples transfer of an allylic hydrogen to new bond formation in an array containing nitrogen.|Determine which fragment transfers hydrogen before assigning the new bond.
+248|allylic β-keto ester → unsaturated ketone|A rearrangement coupled with decarboxylation links the allyl and carbonyl fragments.|Different substitution patterns change relative stereochemistry.
+273|six-membered cycloadduct → diene + dienophile|The reverse [4+2] process breaks two σ bonds.|Only compatible cycloadduct topology permits this disconnection.
+310|diene + carbonyl → oxygen heterocycle|A formal [4+2] process incorporates carbonyl oxygen into a ring.|Carbonyl activation and competing pathways limit scope.
+@Cross-coupling
+24|aryl or vinyl electrophile + alkene → substituted alkene|Alkene insertion and β-hydride elimination follow oxidative addition.|An accessible syn β-H affects the product position.
+35|organotin donor + electrophile → coupled skeleton|Transmetalation and reductive elimination form a carbon bond.|Different organic groups can compete for transfer.
+40|aryl halides → biaryl|Copper-mediated coupling joins aryl positions.|Mixed partners complicate selective cross-coupling.
+74|alkyl halides → alkane|Reductive coupling joins two carbon fragments.|Unlike partners can give statistical mixtures.
+81|aryl electrophile + phenol → diaryl ether|Copper-mediated arylation connects the phenolic oxygen to an aryl group.|Ligand and steric effects change the competitive sites.
+82|aryl halide + amide → N-aryl amide|Copper-assisted N arylation forms an aryl–nitrogen bond.|Multiple nucleophilic sites can compete.
+88|organozinc + organic electrophile → coupled skeleton|A zinc partner transfers carbon to a catalytic metal.|Alkyl partners can undergo β-hydride loss.
+98|terminal alkynes → conjugated diyne|Oxidative coupling joins two terminal sp carbons.|Two different alkynes need not give a single mixed product.
+99|terminal alkyne pair → diyne|Copper-mediated oxidative coupling removes both terminal hydrogens formally.|Ring closure competes with oligomerization for diynes.
+100|haloalkyne + terminal alkyne → unsymmetrical diyne|A copper acetylide participates in cross-coupling.|Homocoupling can complicate product assignment.
+137|terminal alkyne + aryl or vinyl electrophile → substituted alkyne|An alkynyl fragment couples with an sp² fragment.|Oxidative alkyne dimerization may compete.
+140|organoboron donor + organic electrophile → coupled skeleton|Transmetalation moves carbon from boron before reductive elimination.|Protodeboronation may consume one partner.
+144|organomagnesium donor + electrophile → coupled skeleton|Carbon transfer to the catalyst precedes reductive elimination.|Protic groups can quench the donor.
+192|aryl electrophile + amine → arylamine|A metal amido intermediate forms a C–N bond by reductive elimination.|Steric crowding and multiple N sites complicate selectivity.
+193|organosilicon donor + electrophile → coupled skeleton|Activation permits silicon-to-metal carbon transfer.|The silicon substituents control transfer competence.
+245|diene → cyclic alkene + small alkene|A metal alkylidene exchanges alkene fragments via metallacyclobutanes.|Ring strain and intermolecular metathesis compete.
+247|strained cycloalkene → unsaturated polymer|Repeated alkylidene exchange opens monomer rings.|Insufficient strain relief can limit conversion.
+280|two alkenes ⇌ redistributed alkenes|Cycloaddition and cycloreversion exchange fragments at a metal alkylidene.|Self-metathesis and E/Z mixtures are possible.
+306|tethered aryl electrophile and alkene → cyclic alkene derivative|Intramolecular insertion closes the ring before elimination.|Tether length and β-H alignment matter.
+311|allylic electrophile + nucleophile → allylic substitution product|Attack on a metal π-allyl intermediate introduces the new partner.|Linear and branched attack may compete.
+374|arylboron donor + heteroatom donor → aryl heteroatom bond|Oxidative copper coupling links an aryl group to O or N.|Competing nucleophiles and oxidation complicate selectivity.
+@Oxidation
+31|ketone → ester or lactone|A neighboring group migrates to peroxide oxygen as an O–O bond breaks.|Migratory aptitude and anti alignment influence the insertion site.
+47|secondary alcohol + acceptor → ketone|A coordinated transfer moves hydride to another carbonyl.|Reversibility limits conversion.
+130|terminal alkene → carbonyl compound|Metal coordination permits nucleophilic water addition and subsequent oxidation.|Methyl ketones are common. Aldehyde-selective variants exist.
+141|allylic alcohol → epoxy alcohol|Coordination of the hydroxyl directs oxygen delivery from a chiral complex.|An allylic hydroxyl is central to the classical facial model.
+142|alkene → vicinal diol|A chiral complex directs syn addition through a cyclic intermediate.|Face selectivity varies with the alkene substitution pattern.
+143|alkene → vicinal amino alcohol derivative|An organized metal complex delivers nitrogen and oxygen to one face.|Both regiochemistry and facial choice require evaluation.
+154|primary or secondary alcohol → aldehyde or ketone|An alkoxysulfonium species undergoes elimination to a carbonyl.|A hydrogen on the alcohol carbon is required.
+169|hydroxyaryl aldehyde or ketone → polyphenol|An electron-rich aryl group migrates to oxygen before ester cleavage.|Donor position on the ring affects migration.
+184|alcohol → aldehyde or ketone|Activated sulfoxide chemistry enables carbonyl-forming elimination.|A tertiary alcohol lacks the needed carbinol hydrogen.
+210|organosilane → alcohol|Carbon migrates from silicon to oxygen in an activated silicate.|Suitable silicon substituents are required for activation.
+256|alcohol → aldehyde or ketone|Ligand exchange and elimination at a hypervalent iodine center oxidize the alcohol.|Oxidation-sensitive groups can compete.
+287|aldehyde → carboxylic acid|Oxidation increases the number of C–O bonds at aldehyde carbon.|Other oxidation-sensitive sites may require consideration.
+298|primary or secondary alcohol → carbonyl|Silver-mediated oxidation removes two hydrogen equivalents.|Adsorption and competing oxidation can matter.
+356|primary or secondary alcohol → acid or ketone, respectively|Formation and elimination of a chromate ester leads to a carbonyl.|Primary alcohol oxidation can continue through the aldehyde hydrate.
+405|alkene → epoxide|Concerted oxygen transfer forms two C–O bonds from one face.|Alkene relative configuration is retained. Multiple π sites can compete.
+@Reduction
+38|aldehyde or ketone → methylene derivative|Metal-mediated deoxygenation replaces carbonyl oxygen formally with two hydrogens.|The detailed surface mechanism is complex. Acid-sensitive groups may be incompatible.
+42|arene → nonconjugated cyclohexadiene|Alternating electron uptake and protonation partially reduce the aromatic ring.|Substituents determine the favored protonation sites.
+66|organic azide → amine|A phosphorus reagent forms an iminophosphorane before hydrolysis.|Trapping before hydrolysis can redirect the intermediate.
+101|carbonyl compound → amine derivative|Reductive amination involves imine-type intermediates and hydrogen transfer.|N substitution depends on the nitrogen source.
+119|ester → alcohols|Alternating electron and proton transfer reduces the acyl unit.|Other reducible groups can compete.
+134|activated alcohol derivative → C–H|A radical chain replaces an oxygen-derived handle with hydrogen.|Radical rearrangement or cyclization can intervene.
+136|acyl chloride → aldehyde|Controlled surface hydrogenation removes the acyl chloride leaving group.|Further reduction or other reducible functions limit selectivity.
+226|aldehyde or ketone → methylene derivative|Hydrazone-derived intermediates release nitrogen before protonation.|Basic-medium compatibility distinguishes it from acidic deoxygenation.
+242|alkene → chiral saturated derivative|A chiral catalyst differentiates the two alkene faces.|Ligand and substrate decide which face is favored.
+243|prochiral carbonyl → chiral alcohol|A chiral complex delivers hydrogen equivalents to distinguish carbonyl faces.|A symmetric ketone does not give a stereogenic carbinol center.
+286|enone → allylic alcohol|Carbonyl activation favors direct hydride delivery.|1,2 reduction can dominate over conjugate reduction.
+376|primary or secondary amine → methylated amine|Iminium formation and hydride transfer install N-methyl groups.|A tertiary amine cannot enter the usual condensation cycle.
+@Rearrangement
+26|oxime → amide or lactam|The group anti to the departing group migrates to nitrogen.|Oxime geometry controls the migrating group.
+50|vicinal diol → rearranged carbonyl|Loss of a leaving group is coupled to a 1,2 migration and carbonyl formation.|Unsymmetrical diols can rearrange in different directions.
+51|α-diazo ketone → ketene|Nitrogen loss accompanies or precedes a 1,2 migration.|Trapping the ketene changes the isolated functionality.
+54|acyl azide → isocyanate|Nitrogen loss is coupled to migration from carbonyl carbon to nitrogen.|Subsequent capture decides the final derivative.
+63|carboxylic acid derivative → homologated acid|Migration through a ketene intermediate inserts one skeletal carbon overall.|Further reactions of the ketene alter the endpoint.
+75|vicinal diketone → α-hydroxy carboxylate|Nucleophile addition triggers a 1,2 carbon migration.|Unsymmetrical carbonyls introduce a choice of attack site.
+113|α-silyl alkoxide → silyl ether carbanion|Intramolecular attack at silicon moves the silyl group from C to O.|Carbanion stabilization affects the equilibrium.
+120|epoxy alcohol ⇌ positional epoxy alcohol|Intramolecular alkoxide displacement moves the epoxide.|Backside attack inverts the attacked carbon.
+156|activated hydroxamic acid derivative → isocyanate|Migration onto nitrogen displaces an oxygen-derived leaving group.|Competing hydrolysis can divert activated derivatives.
+174|benzyl ammonium ylide → ortho-substituted benzylamine|A [2,3] shift and rearomatization relocate a carbon substituent.|Stevens rearrangement can compete.
+189|oxime sulfonate → α-amino ketone|Deprotonation can lead to a three-membered azirine intermediate.|Choice of α proton governs regiochemistry.
+194|onium ylide → rearranged amine or sulfide|A formal [1,2] migration redistributes the substituents of the ylide.|Radical pair pathways can complicate stereochemistry.
+220|sulfoxide → α-functionalized sulfide|Activation enables thionium formation and nucleophile capture.|The available α-H positions govern possible products.
+261|allylic ether carbanion → homoallylic alcohol|A [2,3] shift exchanges a C–O bond for a C–C bond.|A cyclic arrangement transfers stereochemical information.
+381|vicinal amino alcohol → rearranged carbonyl|Deamination permits neighboring carbon migration with carbonyl formation.|Cyclic examples can expand the ring.
+385|α-halo ketone → rearranged acid derivative|A cyclopropanone is possible for enolizable substrates.|Other pathways exist. Cyclic examples often contract.
+410|primary amide → amine with one fewer carbon|Migration forms an isocyanate whose hydrolysis permits carbon dioxide loss.|A substituted amide nitrogen can block the classical sequence.
+444|aryl ester → hydroxyaryl ketone|Acyl transfer places the acyl fragment on the aromatic ring.|Ortho and para products can compete.
+472|glycosylamine → ketosamine|Proton transfers via an enol-like intermediate reposition the carbonyl.|Other sugar–amine pathways can compete.
+476|propargylic alcohol → unsaturated carbonyl|A formal 1,3 oxygen transposition establishes conjugation.|Substituent pattern controls competing rearrangements.
+@Aromatic substitution
+21|aryl diazonium group → aryl substituent|Copper-mediated electron transfer enables nitrogen loss and substitution.|Competing reduction and radical capture can intervene.
+45|arene + acyl donor → aryl ketone|Acylium-type attack forms a σ complex that loses a proton.|Electron-poor rings react poorly. Acylation typically deactivates the ring.
+46|arene + alkyl donor → alkyl arene|An alkyl electrophile adds to the ring before deprotonation.|Carbocation rearrangement and repeated alkylation may occur.
+55|electron-rich arene → aryl aldehyde|An iminium electrophile installs a one-carbon fragment before hydrolysis.|Ring electronics determine the formylation site.
+72|phenol → hydroxybenzaldehyde|An electrophilic carbene-derived carbon is incorporated into an activated ring.|Ortho substitution often predominates but para substitution is possible.
+96|activated arene + diazonium partner → azo compound|The activated ring attacks the terminal diazonium nitrogen.|Para attack often competes with ortho attack. Ionization matters.
+182|phenoxide + carbon dioxide → hydroxybenzoate|Ring carboxylation incorporates the electrophilic carbon of CO₂.|Cation and substrate influence ortho versus para substitution.
+377|aryl units → directly linked aromatic skeleton|Oxidative aryl coupling can join neighboring aromatic rings.|Alternative coupling sites and rearrangements complicate prediction.
+447|activated phenol → hydroxyaryl aldehyde|An aminomethyl-derived intermediate can be converted into a formyl group.|The phenolic substitution pattern controls available sites.
+@Substitution
+34|alcohol + acidic nucleophile → substitution product|Displacement of an activated alcohol commonly gives inversion.|Steric hindrance and insufficient nucleophile acidity can interfere.
+58|carbocation precursor + nitrile → amide|Nitrile nitrogen traps a cation to form a nitrilium intermediate.|Cation rearrangements may change connectivity.
+60|trialkyl phosphite + alkyl halide → phosphonate|A phosphonium intermediate undergoes dealkylation.|Classical substitution is hindered at tertiary carbon.
+90|alkoxide + alkyl electrophile → ether|Oxygen attacks by backside substitution.|Primary sites favor SN2. Secondary sites can eliminate.
+103|imide derivative + alkyl electrophile → primary amine|N-alkylation followed by release unmasks a primary amine.|Aryl and tertiary carbons resist ordinary SN2.
+155|alkyl halide + halide ⇌ exchanged halide|Backside displacement exchanges the halogen.|Sterics and ion solubility affect equilibrium and rate.
+165|acyl electrophile + amine or alcohol → amide or ester|Addition and elimination at acyl carbon form the new heteroatom bond.|Competing hydrolysis and N/O selectivity matter.
+167|acid + alcohol ⇌ ester + water|Acid-catalyzed addition and elimination pass through a tetrahedral intermediate.|Equilibrium limits conversion. Hindered alcohols can give side reactions.
+223|tertiary amine + alkyl electrophile → ammonium ion|The amine lone pair attacks carbon to quaternize nitrogen.|Congestion slows the bimolecular substitution.
+228|O-acyl derivative + alcohol ⇌ exchanged ester + alcohol|Nucleophilic acyl substitution transfers an ester protecting group.|Other base-sensitive groups may be affected.
+309|acid + alcohol → ester|An activated mixed anhydride transfers the acyl unit.|Steric congestion and hydrolysis compete.
+406|alcohol → alkyl halide|A halide displaces an activated oxyphosphonium group.|Simple secondary cases can invert. Elimination may interfere.
+@Ring formation
+53|β-arylethylamide → dihydroisoquinoline|An activated amide undergoes intramolecular aromatic capture.|An electron-rich ring facilitates closure.
+59|arylethylamine + carbonyl → fused amine|An iminium ion is captured by the tethered aromatic ring.|More than one aromatic position can be available.
+62|aniline derivative + three-carbon unit → quinoline|Conjugate addition and ring closure precede aromatization.|Unsymmetrical rings can furnish regioisomers.
+64|arylhydrazone → indole|Tautomerization and a [3,3] shift precede cyclization.|Alternative enehydrazines can lead to different substituent positions.
+109|isatin + enolizable carbonyl → quinoline carboxylate|Ring opening precedes condensation and closure.|The participating carbonyl partner must supply a suitable α site.
+159|arylamine + unsaturated carbonyl → quinoline|Addition and cyclization establish a fused heterocycle.|Substituent patterns may allow competing orientations.
+162|1,4-dicarbonyl → furan|Cyclization and dehydration establish an aromatic oxygen heterocycle.|The 1,4 spacing is central to five-membered closure.
+163|1,4-dicarbonyl → thiophene|Sulfur transfer permits formation of an aromatic sulfur heterocycle.|Other carbonyl groups can compete for sulfur transfer.
+164|1,4-dicarbonyl + primary amine → pyrrole|Condensation and cyclization incorporate nitrogen in the ring.|The amine determines N substitution.
+236|aldehyde + β-keto ester + urea → dihydropyrimidinone|Multicomponent condensation closes a nitrogen heterocycle.|Several initial condensations are plausible.
+258|alkene → cyclopropane|A carbenoid transfers a methylene unit across a π bond.|Concerted delivery preserves the alkene relative stereochemistry.
+268|aldehyde + β-keto ester units + N source → dihydropyridine|Enamine and unsaturated carbonyl partners combine before ring closure.|Oxidation can convert the initial product to a pyridine.
+270|organic azide + terminal alkyne → triazole|Copper organizes a stepwise cycloaddition.|The 1,4-disubstituted triazole is characteristic of the copper pathway.
+308|hydroxy acid → lactone|Intramolecular attack on an activated acyl group forms a cyclic ester.|Intermolecular ester formation can compete.
+312|primary amine + masked 1,4-dicarbonyl → N-substituted pyrrole|An unmasked dialdehyde equivalent undergoes condensation and closure.|The nitrogen partner determines N substitution.
+464|alkyne + alkene + CO → cyclopentenone|Metal-mediated carbonylative cyclization incorporates a carbonyl carbon.|Unsymmetrical partners complicate ring substitution.
+@Conjugate and multicomponent addition
+9|carbon donor + activated alkene → conjugate adduct|The donor adds at the β carbon, leaving an enolate equivalent.|Direct carbonyl addition may compete.
+129|carbonyl + amine + acid + isocyanide → bis-amide derivative|Iminium capture and acyl transfer assemble four components.|Competing condensations and stereoisomers are possible.
+207|carbonyl + nitrogen and carbon units → α-amino acid|A formal imine addition gives an aminonitrile precursor to the acid.|Achiral inputs need not select a single enantiomer.
+218|two non-enolizable aldehydes → carboxylate + alcohol|Hydride transfer couples oxidation and reduction.|Enolizable partners can instead undergo aldol chemistry.
+219|different aldehydes → carboxylate + alcohol|Intermolecular hydride transfer gives different oxidation states.|Donor and acceptor preferences control the cross-products.
+232|amine + carbonyl + organoboron donor → substituted amine|Migration from a boronate transfers carbon to an iminium center.|A nearby coordinating group often assists transfer.
+241|nitroalkane + activated alkene → nitro adduct|Nitronate attack extends the skeleton at the acceptor β carbon.|Multiple stereocenters can result without complete control.
+244|carbonyl + acid + isocyanide → α-acyloxy amide|Multicomponent addition and acyl transfer form two new connections.|Replacing the carbonyl with an imine changes the reaction family.
+293|alkene → alcohol|Syn hydroboration followed by oxidative replacement with retention installs OH.|The less substituted site is often favored. Sterics and electronics both matter.
+380|Michael donor + enone → cyclic enone|Conjugate addition creates a 1,5-dicarbonyl for intramolecular aldol condensation.|Competing enolate sites may prevent the intended six-membered closure.

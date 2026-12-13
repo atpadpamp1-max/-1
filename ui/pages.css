@@ -1,0 +1,23 @@
+.periodic{display:grid;grid-template-columns:repeat(18,1fr);grid-template-rows:repeat(7,1fr) 12px repeat(2,1fr);gap:4px;min-width:795px;padding:10px 2px}
+.el,.legend span{background:color-mix(in srgb,var(--el) 19%,var(--paper));color:var(--text);border-radius:6px}
+.el{flex-direction:column;gap:0;line-height:1.15;align-items:center;padding:5px 3px 7px;font-size:16px;font-weight:650}
+.el:hover{box-shadow:inset 0 0 0 2px var(--el);transform:translateY(-2px)}
+.el small{font-size:10px;align-self:flex-start;padding-inline-start:2px}
+.g0{--el:#19c397}.g1{--el:#918aff}.g2{--el:#fa6666}.g3{--el:#ffb333}.g4{--el:#37aed8}.g5{--el:#4d80ff}.g6{--el:#a4c252}.g7{--el:#bc7bdb}.g8{--el:#e978b8}.g9{--el:#c7905d}
+.legend{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0 26px}
+.legend span{font-size:11px;padding:4px 8px}
+#plot{max-width:640px;margin:auto;background:var(--field);border-radius:12px;padding:16px;font-size:13px}
+#plot svg{width:100%}.bar{background:var(--line);border-radius:6px;overflow:hidden}.bar>div{height:10px}
+input[type=range],input[type=checkbox]{accent-color:var(--violet)}
+input[type=checkbox]{vertical-align:middle;min-height:0}
+.half{margin-bottom:16px}.half[open] #halfOut{padding-top:20px}.half .equation{padding:12px}
+.dedication{text-align:center;background:radial-gradient(ellipse at top,var(--pale),transparent 70%),var(--paper);padding:44px 16px;margin-bottom:18px}
+.dedication h2{justify-content:center;letter-spacing:0;margin:17px 0;font-size:25px}
+.dedication p{max-width:550px;margin:25px auto 0;font-size:15px}
+.dedication ul{display:flex;list-style:none;flex-wrap:wrap;justify-content:center;gap:12px 23px;margin:24px auto 0;padding:0;font-size:17px;color:var(--violet);font-weight:600}
+.launch{display:flex;gap:13px;align-items:center;font-weight:640;font-size:15px}
+.launch svg:last-child{margin-inline-start:auto}
+.launch:hover{text-decoration:none;transform:translateY(-3px)}
+.feedback{background:var(--field);padding:18px;border-radius:10px;margin:10px auto}
+#answerForm{display:flex;align-items:center;gap:12px;margin-top:20px}#answerForm input{flex:1}
+@media(max-width:640px){#element h2{font-size:14px}#element button{font-size:12px;padding:9px}.listitem{flex-wrap:wrap}.el{font-size:14px}}
